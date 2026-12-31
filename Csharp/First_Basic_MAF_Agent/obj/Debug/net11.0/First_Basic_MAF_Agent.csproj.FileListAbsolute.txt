@@ -1,0 +1,17 @@
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\bin\Debug\net11.0\First_Basic_MAF_Agent.exe
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\bin\Debug\net11.0\First_Basic_MAF_Agent.deps.json
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\bin\Debug\net11.0\First_Basic_MAF_Agent.runtimeconfig.json
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\bin\Debug\net11.0\First_Basic_MAF_Agent.runtimeconfig.dev.json
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\bin\Debug\net11.0\First_Basic_MAF_Agent.dll
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\bin\Debug\net11.0\First_Basic_MAF_Agent.pdb
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\First_Basic_MAF_Agent.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\First_Basic_MAF_Agent.AssemblyInfoInputs.cache
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\First_Basic_MAF_Agent.AssemblyInfo.cs
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\First_Basic_MAF_Agent.csproj.CoreCompileInputs.cache
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\First_Basic_MAF_Agent.sourcelink.json
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\First_Basic_MAF_Agent.dll
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\refint\First_Basic_MAF_Agent.dll
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\First_Basic_MAF_Agent.pdb
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\First_Basic_MAF_Agent.genruntimeconfig.cache
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\ref\First_Basic_MAF_Agent.dll
+C:\Users\dell\Documents\HandsOn\MAF\microsoft-agent-framework-demos\Csharp\First_Basic_MAF_Agent\obj\Debug\net11.0\First_Ba.151A6CA9.Up2Date
