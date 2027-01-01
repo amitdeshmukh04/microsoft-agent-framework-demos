@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("First_Basic_MAF_Agent")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad32baeb764b5750b3f568bb645cb937804515f8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ddcf3deed9d0f4187cd73fa3ff0c8778ee6901f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("First_Basic_MAF_Agent")]
 [assembly: System.Reflection.AssemblyTitleAttribute("First_Basic_MAF_Agent")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
